@@ -19,4 +19,4 @@ A simple web UI for face detection using the face_recognition library.
 ## Features
 
 - Upload an image
-- Detect faces and highlight them with red rectangles
+- Detect faces and highlight them with red rectangles# face_recognition_ui
